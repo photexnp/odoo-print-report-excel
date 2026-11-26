@@ -1,0 +1,55 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#187856;">Excel Export for Printed Reports</h2>
+        <h3 class="oe_slogan">Every report of the Print menu, also as an Excel .xlsx workbook</h3>
+        <p class="oe_mt32" style="font-size:16px;">
+            Odoo prints invoices, quotations, orders and delivery slips as PDF, which you cannot sort,
+            sum or reuse. This app adds an Excel version next to each report of the Print menu, in list
+            and form views. One click gives you a workbook with the same content as the PDF, ready for
+            formulas, pivot tables and imports into other tools.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">An Excel item for each report</h3>
+        <p class="oe_mt32" style="text-align:center;">
+            "Invoice PDF (Excel)", "Quotation / Order (Excel)", "Delivery Slip (Excel)": each report of
+            the Print menu gets its Excel version right after it. It works for one record or for all the
+            records selected in a list.
+        </p>
+        <div class="oe_demo oe_screenshot" style="text-align:center;">
+            <img src="screenshot_print_menu.png" alt="Print menu of an invoice with Excel versions of each report" style="max-width:100%;"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">Real numbers, not text</h3>
+        <p class="oe_mt32" style="text-align:center;">
+            Amounts, prices, quantities and percentages are written as numbers, with their currency
+            symbol or unit kept as the cell format, so totals and formulas work at once. Each printed
+            record gets its own sheet, named after it.
+        </p>
+        <div class="oe_demo oe_screenshot" style="text-align:center;">
+            <img src="screenshot_workbook.png" alt="Invoice lines exported to an Excel sheet with numeric amounts" style="max-width:100%;"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h3 class="oe_slogan">Good to know</h3>
+        <ul style="font-size:15px;">
+            <li>Works with the reports of every app, including your own report templates: the report is
+                rendered as for its PDF, then its text and tables are written to the workbook.</li>
+            <li>Same access rights as the PDF: users only get the records they are allowed to print.</li>
+            <li>Amounts are read with the separators of the document's language (1,234.50 or 1.234,50).</li>
+            <li>Logos, images and page layout are left out: the workbook holds the data of the report.</li>
+            <li>Plain-text reports (such as label printer reports) have no Excel version.</li>
+            <li>No extra Python library: it uses XlsxWriter, which Odoo already ships.</li>
+        </ul>
+    </div>
+</section>
